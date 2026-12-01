@@ -1,294 +1,335 @@
 {
   "설명": "노션 「DM 자료 모음」을 읽은 기록이에요. 본문은 같은 폴더의 <id>.md (노션 원문 그대로). icon 이 viav 로고(custom:viav-monogram-milk)면 올려도 되는 자료예요. web_published 는 노션 연결로 알 수 없어서 null(확인 못 함), 꺼진 걸 확인하면 false 로 적어요.",
   "source_page": "414af78d7b3481f09f66d63d60b8b267",
-  "fetched_at": "2026-12-01",
+  "fetched_at": "2026-12-02",
   "pages": [
     {
       "id": "429af78d7b3481b8b11fc7471fc59c5a",
       "notion_title": "CC | 픽업 안내 문구 + 시간표 양식",
       "icon": "custom:viav-monogram-milk",
       "date": "2026-12-01",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-12-01T03:17:39.482Z"
     },
     {
       "id": "427af78d7b34818487e3e4c402873aa9",
       "notion_title": "CC | 떡 디저트 숫자 정리표 + 어른 손님 소개 문장 10개",
       "icon": "🔴",
       "date": "2026-11-30",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-29T23:08:38.252Z"
     },
     {
       "id": "425af78d7b3481319e4cf6110a1cb224",
       "notion_title": "CC | 그대로 복사해 쓰는 아이디어 요청 문장",
       "icon": "🔴",
       "date": "2026-11-28",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-27T23:57:22.673Z"
     },
     {
       "id": "424af78d7b34813b81adc06e6266e48e",
       "notion_title": "CC | 예약 오픈 알림 문구 모음",
       "icon": "🔴",
       "date": "2026-11-27",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-26T22:13:20.128Z"
     },
     {
       "id": "424af78d7b3481e7b791cb8c5cc3544d",
       "notion_title": "우리 가게 홍보 이미지, 쉽게 만들어요!",
       "icon": "custom:viav-monogram-milk",
       "date": "2026-11-26",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-26T14:36:37.224Z"
     },
     {
       "id": "422af78d7b348110b38ffdbd1898a8a0",
       "notion_title": "CC | 자막 점검표 · 메뉴 이름 메모 틀",
       "icon": "🔴",
       "date": "2026-11-25",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-24T22:13:22.382Z"
     },
     {
       "id": "420af78d7b34816ba0ace5ad289b9ffb",
       "notion_title": "CC | 따라 찍을 릴스 고르는 기준 · 찍기 메모",
       "icon": "🔴",
       "date": "2026-11-23",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-22T22:13:21.365Z"
     },
     {
       "id": "41eaf78d7b3481af80e0e8025b594c5d",
       "notion_title": "CC | 스토리 올리기 전·후 점검표",
       "icon": "🔴",
       "date": "2026-11-21",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-24T01:07:53.083Z"
     },
     {
       "id": "41daf78d7b348196be01eb772fe21f8a",
       "notion_title": "CC | 쿠폰 이유 문구 10개와 점검표",
       "icon": "🔴",
       "date": "2026-11-20",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-19T23:01:37.063Z"
     },
     {
       "id": "41baf78d7b34819dbe95d60e72bf9fd7",
       "notion_title": "CC | 음악 고르기 체크리스트",
       "icon": "🔴",
       "date": "2026-11-18",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-17T23:39:42.067Z"
     },
     {
       "id": "41aaf78d7b3481dfb47bcda06ee3f33e",
       "notion_title": "CC | 겨울 메뉴 체크리스트와 소개 문장 10개",
       "icon": "custom:viav-monogram-milk",
       "date": "2026-11-16",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-17T11:49:23.939Z"
     },
     {
       "id": "41baf78d7b3481af907be95897956f1f",
       "notion_title": "CC | 포멜리 첫 사진 순서표",
       "icon": "🔴",
       "date": "2026-11-19",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-17T22:59:35.286Z"
     },
     {
       "id": "41baf78d7b3481c08c5fd4cab6f5b738",
       "notion_title": "CC | 연말 DM 답장 예시 5개",
       "icon": "custom:viav-monogram-milk",
       "date": "2026-11-17",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-17T04:32:54.848Z"
     },
     {
       "id": "41aaf78d7b3481648620f828ceabb62d",
       "notion_title": "CC | 릴스 올리는 요일 표",
       "icon": "🔴",
       "date": "2026-11-17",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-16T22:57:42.545Z"
     },
     {
       "id": "419af78d7b3481288898d060a7b7fd6c",
       "notion_title": "CC | 시간 자막 4컷 체크리스트",
       "icon": "🔴",
       "date": "2026-11-16",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-15T22:58:03.603Z"
     },
     {
       "id": "418af78d7b3481de967ce7dfae4da03a",
       "notion_title": "CC | 3칸 판매 글 빈칸표",
       "icon": "🔴",
       "date": "2026-11-15",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-14T22:57:09.767Z"
     },
     {
       "id": "416af78d7b3481cf95e9d954d9b066d6",
       "notion_title": "CC | 처음 손님 추천 문구",
       "icon": "🔴",
       "date": "2026-11-13",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-12T22:58:28.429Z"
     },
     {
       "id": "414af78d7b34819dab0bfaba8aea41fe",
       "notion_title": "CC | 대표 사진 프롬프트 모음",
       "icon": "🔴",
       "date": "2026-11-11",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-10T22:58:02.896Z"
     },
     {
       "id": "412af78d7b34819880d0e3875636cc21",
       "notion_title": "CC | 10초 자막 점검표",
       "icon": "🔴",
       "date": "2026-11-09",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-08T22:56:31.192Z"
     },
     {
       "id": "411af78d7b3481f7be6ec9c6996a2fff",
       "notion_title": "CC | 하나 더 아이디어 정리표",
       "icon": "🔴",
       "date": "2026-11-08",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-07T22:56:57.850Z"
     },
     {
       "id": "40faf78d7b348167aaf9d6189cde068b",
       "notion_title": "CC | 안내문 이유 5문장",
       "icon": "🔴",
       "date": "2026-11-06",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-05T22:56:42.609Z"
     },
     {
       "id": "40daf78d7b348188aa85e3f4620d2864",
       "notion_title": "CC | 캔바 프롬프트 모음",
       "icon": "🔴",
       "date": "2026-11-04",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-03T22:57:14.325Z"
     },
     {
       "id": "40caf78d7b34813ea326da48003bde9e",
       "notion_title": "CC | 프로필 10분 점검표",
       "icon": "🔴",
       "date": "2026-11-03",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-02T22:56:16.271Z"
     },
     {
       "id": "40baf78d7b3481bd96c7f0ebb85d4075",
       "notion_title": "CC | 릴스 촬영 체크표",
       "icon": "🔴",
       "date": "2026-11-02",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-01T22:56:52.097Z"
     },
     {
       "id": "40aaf78d7b348195a42ffc4d65883752",
       "notion_title": "CC | 손글씨 카드 문구 가이드",
       "icon": "🔴",
       "date": "2026-11-01",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-10-31T22:56:08.342Z"
     },
     {
       "id": "408af78d7b3481109701f2a2d6e2c8eb",
       "notion_title": "CC | 후기 허락 받는 문구",
       "icon": "🔴",
       "date": "2026-10-30",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-10-29T22:56:16.405Z"
     },
     {
       "id": "406af78d7b34818795dfdb64a6b45810",
       "notion_title": "CC | DM 답장 스킬 세트",
       "icon": "custom:viav-monogram-milk",
       "date": "2026-10-28",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-10-29T07:56:31.146Z"
     },
     {
       "id": "405af78d7b3481249c53d2d1da9db145",
       "notion_title": "CC | 우리 손님 나이대 체크표",
       "icon": "🔴",
       "date": "2026-10-27",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-10-27T14:30:23.702Z"
     },
     {
       "id": "404af78d7b34813e87d2c2ddc9faf81e",
       "notion_title": "CC | 첫 장면 고르기 표",
       "icon": "🔴",
       "date": "2026-10-26",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-10-25T22:56:00.089Z"
     },
     {
       "id": "403af78d7b3481aab567c27004ed7063",
       "notion_title": "CC | 손님 질문 10개 뽑는 표",
       "icon": "🔴",
       "date": "2026-10-25",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-10-29T07:57:15.862Z"
     },
     {
       "id": "401af78d7b3481ca9871f05c68c87634",
       "notion_title": "CC | 프로필 주문 한 줄 예시 모음",
       "icon": "🔴",
       "date": "2026-10-23",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-10-22T22:56:35.843Z"
     },
     {
       "id": "3ffaf78d7b3481d4a728dab429774b89",
       "notion_title": "CC | 주문 안내문 프롬프트",
       "icon": "custom:viav-monogram-milk",
       "date": "2026-10-21",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-10-29T09:00:42.530Z"
     },
     {
       "id": "3feaf78d7b3481f5a33aeb7ee9dc9ffc",
       "notion_title": "'트렌디한 요즘 맛'소식 + 후킹멘트 프롬프트",
       "icon": "custom:viav-monogram-milk",
       "date": "2026-10-20",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-10-29T07:59:06.409Z"
     },
     {
       "id": "3fdaf78d7b34815fb3ded3ce4ace09cd",
       "notion_title": "CC | 따라 찍기 좋은 릴스 고르는 체크리스트",
       "icon": "custom:viav-monogram-milk",
       "date": "2026-10-19",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-10-29T07:58:43.534Z"
     },
     {
       "id": "3fcaf78d7b3481c498e3f45d686b5f35",
       "notion_title": "CC | 릴스 대본 빈칸 채우기 세트",
       "icon": "🔴",
       "date": "2026-10-18",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-10-20T05:02:22.308Z"
     },
     {
       "id": "421af78d7b34810e9a34f4f2f3b5766e",
       "notion_title": "사진+영상 4개로 우리 가게 하루 릴스 만들기",
       "icon": "custom:viav-monogram-milk",
       "date": "2026-11-23",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-24T02:21:10.499Z"
     },
     {
       "id": "420af78d7b34815caf51e061b82d09a3",
       "notion_title": "CR | DM 답장, AI로 3개 미리 써 두기",
       "icon": "🔴",
       "date": "2026-11-23",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-22T04:13:51.705Z"
     },
     {
       "id": "420af78d7b3481608d53fbe58fac932d",
       "notion_title": "CR | 1인 사장님, 주말 주문 5단계",
       "icon": "🔴",
       "date": "2026-11-23",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-24T01:07:52.269Z"
     },
     {
       "id": "420af78d7b348112b69be3ffb04c79da",
       "notion_title": "CR | 손님은 오기 전에 이 3가지를 봐요",
       "icon": "🔴",
       "date": "2026-11-23",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-22T03:01:38.602Z"
     },
     {
       "id": "41caf78d7b3481508351c5eaa47acb93",
       "notion_title": "CR | 주문 하나, 시간만 찍으면 릴스예요",
       "icon": "🔴",
       "date": "2026-11-19",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-18T07:41:54.186Z"
     },
     {
       "id": "426af78d7b3481faa037e84939b943fd",
       "notion_title": "CR | 디저트가 더 맛있어 보이는 컬러 조합 4가지",
       "icon": "custom:viav-monogram-milk",
       "date": "2026-11-28",
-      "web_published": null
+      "web_published": null,
+      "last_edited": "2026-11-28T12:44:06.964Z"
     }
   ]
 }
