@@ -2,7 +2,7 @@
   "published": {
     "429af78d7b3481b8b11fc7471fc59c5a": {
       "title": "픽업 안내 문구 + 시간표 양식",
-      "hash": "541401cfcd3d8ef4",
+      "hash": "da2a2a0c6b4ece17",
       "slug": "pickup-notice-timetable",
       "category": "주문으로-이어지기"
     },
@@ -61,5 +61,5 @@
       "category": "AI로-콘텐츠-만들기"
     }
   },
-  "updated": "2026-12-01 21:31"
+  "updated": "2026-12-02 09:50"
 }
