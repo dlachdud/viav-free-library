@@ -150,6 +150,8 @@ def convert(raw, title):
     text = re.sub(r"^-{3,}\s*$", "\n", text, flags=re.M)
     # 다른 콜아웃은 인용 상자로
     text = re.sub(r"<callout[^>]*>(.*?)</callout>", lambda m: "\n".join("> " + l for l in inline(m.group(1)).split("\n") if l.strip()), text, flags=re.S)
+    # 노션 여러 줄 인용(<quote>…</quote>)도 > 인용으로 (2026-12-01 비아: 인용이 자료실에서 안 보임)
+    text = re.sub(r"<quote[^>]*>(.*?)</quote>", lambda m: "\n".join("> " + l.strip() for l in inline(m.group(1)).split("\n") if l.strip()), text, flags=re.S)
     # 2) 코드 · 표를 먼저 바꿔 두고, 나머지는 줄 단위
     blocks, out = [], []
     parts = re.split(r"(```[^\n]*\n.*?```|<table.*?</table>)", text, flags=re.S)
