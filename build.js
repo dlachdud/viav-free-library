@@ -154,6 +154,9 @@ if (fs.existsSync(IMG)) {
   for (const f of fs.readdirSync(IMG)) fs.copyFileSync(path.join(IMG, f), path.join(DIST, "assets", "img", f));
 }
 for (const b of bodies) fs.writeFileSync(path.join(DIST, "assets", b.file), JSON.stringify({ open: b.open, locked: b.locked }));
+// VIAV 조명 생성기 (creative 폴더 통째로 → 주소 /creative/lighting/) (2026-12-03 비아)
+const CREATIVE = path.join(ROOT, "creative");
+if (fs.existsSync(CREATIVE)) fs.cpSync(CREATIVE, path.join(DIST, "creative"), { recursive: true });
 
 // 나만 보는 관리자 페이지 (admin.html → dist/<관리자 주소>/index.html)
 // 주소는 저장소가 공개라서 저장소에 적지 않고, Vercel 환경 변수 VIAV_ADMIN_PATH 에만 둬요 (kanri- 로 시작).
