@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Art of Light | VIAV Creative Library</title>
+<meta name="description" content="사진 한 장, 24가지 빛의 가능성. 조명 스타일을 골라 제품·인물·네일 사진 편집 프롬프트를 복사하세요.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Art of Light | VIAV Creative Library">
+<meta property="og:description" content="사진 한 장, 24가지 빛의 가능성. 조명 스타일을 골라 제품·인물·네일 사진 편집 프롬프트를 복사하세요.">
+<meta property="og:image" content="../assets/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="../assets/brand/viav.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../styles/tokens.css">
+<link rel="stylesheet" href="../styles/global.css">
+<link rel="stylesheet" href="../styles/components.css">
+<link rel="stylesheet" href="../styles/responsive.css">
+</head><body class="lighting-page">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="masthead wrap"><a class="wordmark" href="../">VIAV<span>CREATIVE LIBRARY</span></a><nav aria-label="주 메뉴"><a href="../#library" data-library-link>도구 목록</a><a href="https://www.instagram.com/viav_here/" target="_blank" rel="noopener noreferrer">Instagram</a></nav></header>
+<main id="main">
+<section class="hero light-hero wrap">
+  <div class="hero-copy"><p class="kicker">VOL. 01 / THE ART OF LIGHT</p><p class="service-label">AI LIGHTING PROMPT GENERATOR</p><h1>ONE PHOTO.<br>24 WAYS OF LIGHT.</h1><p class="lead">사진 한 장, 24가지 빛의 가능성.</p><p class="subcopy">원하는 조명을 고르고 프롬프트를 복사하세요.<br>제품, 인물, 네일 사진에 다양한 조명을 연출해 보세요.</p><a class="button primary" href="#lighting-gallery">조명 고르기</a></div>
+  <figure><div class="hero-image image-frame"><img src="../assets/images/lighting/00_master.webp" alt="조명을 적용하기 전 WAY To YOU 캔들과 성냥병 원본" fetchpriority="high" onerror="this.remove()"><span class="image-placeholder">이미지 준비 중</span></div><figcaption>WAY To YOU / 원본 사진</figcaption></figure>
+</section>
+<section class="howto wrap" aria-labelledby="how-title"><h2 id="how-title">사용 방법</h2><ol><li><strong>조명 고르기</strong><span>원하는 분위기의 사진을 선택하세요.</span></li><li><strong>프롬프트 설정하기</strong><span>비율, 상세 정도, 언어를 고르세요.</span></li><li><strong>ChatGPT에서 사용하기</strong><span>조명을 바꾸고 싶은 사진을 첨부하고 복사한 문장을 보내세요.</span></li></ol></section>
+<section class="workbench wrap" id="lighting-gallery" aria-labelledby="gallery-title">
+  <div class="section-heading"><div><h2 id="gallery-title">Lighting gallery</h2><p>같은 제품을 비추는 24가지 빛</p></div><a class="text-link" href="#prompt-panel">프롬프트로 이동</a></div>
+  <noscript><p>프롬프트 생성기를 쓰려면 JavaScript를 켜주세요.</p></noscript>
+  <p id="data-error" class="notice" role="alert" hidden>조명 데이터를 불러오지 못했습니다. <button type="button" id="retry">다시 불러오기</button></p>
+  <div id="lighting-workspace" hidden>
+    <div class="gallery-controls"><div class="filters" id="filters" role="group" aria-label="조명 필터"></div><label class="search"><span class="visually-hidden">조명 검색</span><input type="search" id="search" placeholder="한글명 또는 영문명 검색"></label></div>
+    <p id="results-count" class="results-count" role="status"></p>
+    <div id="light-grid" class="light-grid"></div>
+    <div id="no-results" class="notice" hidden>일치하는 조명이 없어요. 검색어를 바꾸거나 필터를 해제해 보세요.</div>
+    <section class="builder" id="prompt-panel" aria-labelledby="prompt-title">
+      <section class="selection" aria-labelledby="selected-title">
+        <p class="kicker">SELECTED LIGHTING</p><h2 id="selected-title"></h2><p id="selected-name"></p>
+        <div id="preview-frame"></div><div class="comparison" role="group" aria-label="사진 비교">
+          <button id="show-result" type="button" aria-pressed="true">조명 적용</button><button id="show-master" type="button" aria-pressed="false">원본 사진</button>
+        </div><p class="hint" id="compare-note"></p>
+        <p id="selected-description"></p><h3>추천 업종 및 활용 분야</h3><p class="hint">24가지 조명은 제품, 인물, 네일, 음식, 꽃 사진 등 다양한 사진에 적용할 수 있어요. 아래에서 이 조명과 잘 어울리는 분야를 확인하세요.</p><ul class="industries" id="industries"></ul>
+      </section>
+      <section class="prompt-editor">
+        <p class="kicker">PROMPT BUILDER</p><h2 id="prompt-title">Your prompt</h2>
+        <fieldset><legend>이미지 비율</legend><div id="ratios" class="options"></div></fieldset>
+        <div class="settings">
+          <fieldset><legend>프롬프트 유형</legend><div class="options"><label><input type="radio" name="type" value="basic" checked><span>BASIC · 간결형</span></label><label><input type="radio" name="type" value="pro"><span>PRO · 상세형</span></label></div></fieldset>
+          <fieldset><legend>언어</legend><div class="options"><label><input type="radio" name="language" value="ko" checked><span>한국어</span></label><label><input type="radio" name="language" value="en"><span>English</span></label></div></fieldset>
+        </div>
+        <p class="hint" id="edit-note">프롬프트를 직접 편집할 수 있어요. 조명이나 설정을 바꾸면 편집한 문장이 새 프롬프트로 바뀝니다.</p>
+        <label class="visually-hidden" for="prompt">생성된 프롬프트</label>
+        <textarea id="prompt" rows="10" spellcheck="false" aria-describedby="edit-note"></textarea>
+        <div class="prompt-actions"><button class="button primary" type="button" id="copy">프롬프트 복사</button><button class="button ghost" type="button" id="download">TXT 저장</button><button class="text-link" type="button" id="reset">설정 초기화</button></div>
+        <p class="copy-status" id="copy-status" role="status"></p>
+        <a class="button ghost" href="https://chatgpt.com" target="_blank" rel="noopener noreferrer">ChatGPT에서 사용하기</a>
+        <p class="hint">ChatGPT에 조명을 바꾸고 싶은 사진을 첨부하고 복사한 프롬프트를 붙여 넣으세요.</p>
+      </section>
+    </section>
+    <div class="mobile-copy"><a href="#prompt-panel" id="mobile-selected" aria-label="선택한 조명 및 프롬프트 설정"></a><button class="button primary" type="button" id="mobile-copy">프롬프트 복사</button></div>
+  </div>
+</section>
+</main>
+<footer class="footer"><div class="wrap footer-content"><div><a class="footer-brand" href="../">DESIGNED BY VIAV</a><p>하루 10분, 주문으로 연결되는 릴스.</p></div><a class="button ghost" href="https://www.instagram.com/viav_here/" target="_blank" rel="noopener noreferrer">Instagram @viav_here</a></div></footer>
+<script type="module" src="../scripts/lighting-entry.js"></script></body></html>

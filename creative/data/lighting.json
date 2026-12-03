@@ -1,0 +1,561 @@
+[
+  {
+    "id": "rembrandt",
+    "number": "01",
+    "slug": "rembrandt",
+    "englishName": "Rembrandt",
+    "koreanName": "렘브란트 조명",
+    "shortDescriptionKo": "측면 위 45도 키라이트와 반대편의 깊은 그림자가 만드는 회화적 명암.",
+    "shortDescriptionEn": "Painterly depth from a raised side key.",
+    "detailedPromptKo": "옆 위 45도에서 주광을 비추고 반대편 보조광을 줄이세요. 곡면의 명암을 부드럽게 연결하고 반대편에는 깊은 그림자를 남기세요.",
+    "detailedPromptEn": "Place a moderately focused key 45 degrees above and to camera left. Model curved surfaces with a smooth transition into deep opposing shadows and restrained fill.",
+    "categories": [
+      "dramatic",
+      "warm"
+    ],
+    "recommendedIndustries": [
+      "가죽공방",
+      "향수 및 캔들",
+      "인물 사진",
+      "네일"
+    ],
+    "imagePath": "assets/images/lighting/01_rembrandt.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 렘브란트 조명을 적용한 예시"
+  },
+  {
+    "id": "clamshell",
+    "number": "02",
+    "slug": "clamshell",
+    "englishName": "Clamshell",
+    "koreanName": "클램셸 조명",
+    "shortDescriptionKo": "정면 위 확산광과 아래 반사광으로 그림자를 줄이고 표면을 고르게 비춘다.",
+    "shortDescriptionEn": "Soft, even light from above and below.",
+    "detailedPromptKo": "렌즈 위의 확산광과 아래의 반사판을 사용하세요. 앞면을 고르게 밝히고 바닥 접촉 그림자는 옅게 두세요.",
+    "detailedPromptEn": "Place a large softbox above the lens and a white reflector below it. Keep the lid and glass reflections broad, make the front labels evenly legible, and retain faint contact shadows.",
+    "categories": [
+      "soft"
+    ],
+    "recommendedIndustries": [
+      "디저트",
+      "떡케이크",
+      "답례품",
+      "인물 사진",
+      "네일"
+    ],
+    "imagePath": "assets/images/lighting/02_clamshell.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 클램셸 조명을 적용한 예시"
+  },
+  {
+    "id": "split-lighting",
+    "number": "03",
+    "slug": "split_lighting",
+    "englishName": "Split Lighting",
+    "koreanName": "분할 조명",
+    "shortDescriptionKo": "한쪽 측면에 집중한 빛으로 밝은 면과 어두운 면을 뚜렷하게 가른다.",
+    "shortDescriptionEn": "A clear division between light and shadow.",
+    "detailedPromptKo": "측면 90도에서 빛을 비추고 반대편으로 새는 빛을 제한하세요. 곡면을 따라 명암의 경계를 보여주세요.",
+    "detailedPromptEn": "Aim a directional key from 90 degrees camera right and flag the opposite side. Let a distinct light-to-dark boundary follow the curved product surfaces.",
+    "categories": [
+      "dramatic"
+    ],
+    "recommendedIndustries": [
+      "가죽공방",
+      "액세서리",
+      "패션",
+      "인물 사진"
+    ],
+    "imagePath": "assets/images/lighting/03_split_lighting.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 분할 조명을 적용한 예시"
+  },
+  {
+    "id": "high-key",
+    "number": "04",
+    "slug": "high_key",
+    "englishName": "High Key",
+    "koreanName": "하이키 조명",
+    "shortDescriptionKo": "풍부한 확산광과 필라이트로 전체를 밝게 비추고 그림자를 줄인다.",
+    "shortDescriptionEn": "A bright, even scene with minimal shadows.",
+    "detailedPromptKo": "넓은 중성 확산광과 충분한 보조광으로 배경과 제품을 밝히세요. 밝은 면과 라벨의 세부를 살리세요.",
+    "detailedPromptEn": "Use a large neutral key and generous fill with softly illuminated existing backdrop. Lift the shadows while preserving black lid detail, paper highlights and product edges.",
+    "categories": [
+      "soft"
+    ],
+    "recommendedIndustries": [
+      "디저트",
+      "떡케이크",
+      "꽃집",
+      "네일"
+    ],
+    "imagePath": "assets/images/lighting/04_high_key.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 하이키 조명을 적용한 예시"
+  },
+  {
+    "id": "venetian-blinds",
+    "number": "05",
+    "slug": "venetian_blinds",
+    "englishName": "Venetian Blinds",
+    "koreanName": "블라인드 조명",
+    "shortDescriptionKo": "블라인드 사이로 들어오는 평행한 줄무늬 빛과 그림자.",
+    "shortDescriptionEn": "Regular bands of sunlight and shadow.",
+    "detailedPromptKo": "화면 밖 블라인드를 지난 평행한 빛을 제품과 배경에 투사하고 표면의 굴곡을 따라 줄무늬 모양을 바꾸세요.",
+    "detailedPromptEn": "Project parallel bands from an off-frame venetian blind across backdrop, products and linen. Match the bands to the depth and curvature of each surface.",
+    "categories": [
+      "natural",
+      "creative"
+    ],
+    "recommendedIndustries": [
+      "꽃집",
+      "카페",
+      "향수 및 캔들",
+      "네일"
+    ],
+    "imagePath": "assets/images/lighting/05_venetian_blinds.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 블라인드 조명을 적용한 예시",
+    "constraints": {
+      "ko": "실제 블라인드는 추가하지 마세요.",
+      "en": "Do not add an actual blind."
+    }
+  },
+  {
+    "id": "hard-top-light",
+    "number": "06",
+    "slug": "hard_top_light",
+    "englishName": "Hard Top Light",
+    "koreanName": "강한 탑라이트",
+    "shortDescriptionKo": "제품 바로 위에서 수직으로 떨어지는 강한 직광과 짧고 뚜렷한 그림자.",
+    "shortDescriptionEn": "Hard vertical light with crisp shadows.",
+    "detailedPromptKo": "제품 바로 위에서 작고 강한 직광을 비추세요. 테두리나 제품 밑에 짧고 선명한 그림자를 만드세요.",
+    "detailedPromptEn": "Use a small hard source directly overhead. Concentrate highlights on upper-facing surfaces and let short, distinct shadows collect under rims and bases.",
+    "categories": [
+      "dramatic"
+    ],
+    "recommendedIndustries": [
+      "떡케이크",
+      "네일",
+      "패션"
+    ],
+    "imagePath": "assets/images/lighting/06_hard_top_light.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 강한 탑라이트을 적용한 예시"
+  },
+  {
+    "id": "low-key",
+    "number": "07",
+    "slug": "low_key",
+    "englishName": "Low Key",
+    "koreanName": "로우키 조명",
+    "shortDescriptionKo": "깊은 그림자 속에서 제한된 키라이트로 제품의 형태와 소재를 강조한다.",
+    "shortDescriptionEn": "Selective highlights against deep shadows.",
+    "detailedPromptKo": "좁은 빛으로 제품의 형태와 질감을 드러내세요. 보조광은 줄이고 배경에 깊은 그림자를 남기세요.",
+    "detailedPromptEn": "Use a narrowly controlled side key with minimal fill. Let the existing backdrop fall into deep shadow while keeping important edges and texture legible.",
+    "categories": [
+      "dramatic"
+    ],
+    "recommendedIndustries": [
+      "가죽공방",
+      "액세서리",
+      "향수 및 캔들",
+      "인물 사진"
+    ],
+    "imagePath": "assets/images/lighting/07_low_key.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 로우키 조명을 적용한 예시"
+  },
+  {
+    "id": "direct-flash",
+    "number": "08",
+    "slug": "direct_flash",
+    "englishName": "Direct Flash",
+    "koreanName": "직접 플래시",
+    "shortDescriptionKo": "렌즈 가까운 정면 플래시가 만드는 강한 하이라이트와 선명한 그림자.",
+    "shortDescriptionEn": "Crisp on-camera flash.",
+    "detailedPromptKo": "렌즈 축에 가까운 작은 플래시의 밝은 점반사와 제품 뒤의 선명한 그림자를 재현하세요.",
+    "detailedPromptEn": "Use a compact flash near the lens axis. Reproduce crisp reflections and a distinct tight shadow projected behind the objects with rapid light falloff.",
+    "categories": [
+      "dramatic",
+      "creative"
+    ],
+    "recommendedIndustries": [
+      "네일",
+      "액세서리",
+      "패션"
+    ],
+    "imagePath": "assets/images/lighting/08_direct_flash.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 직접 플래시을 적용한 예시"
+  },
+  {
+    "id": "dappled-light",
+    "number": "09",
+    "slug": "dappled_light",
+    "englishName": "Dappled Light",
+    "koreanName": "나뭇잎 그림자 조명",
+    "shortDescriptionKo": "나뭇잎 틈을 통과한 듯한 불규칙한 빛과 그림자.",
+    "shortDescriptionEn": "Irregular pools of sunlight and shade.",
+    "detailedPromptKo": "화면 밖 나뭇잎 사이를 통과한 듯한 다양한 크기의 빛을 떨어뜨리세요. 빛의 가장자리는 부드럽게 표현하세요.",
+    "detailedPromptEn": "Use directional daylight through an off-frame leafy canopy. Project irregular pools of varying sizes with optically plausible soft edges and retain the underlying product detail.",
+    "categories": [
+      "natural",
+      "creative"
+    ],
+    "recommendedIndustries": [
+      "디저트",
+      "꽃집",
+      "카페"
+    ],
+    "imagePath": "assets/images/lighting/09_dappled_light.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 나뭇잎 그림자 조명을 적용한 예시",
+    "constraints": {
+      "ko": "원본에 없는 식물을 추가하지 마세요.",
+      "en": "Do not add plants."
+    }
+  },
+  {
+    "id": "overcast-soft-light",
+    "number": "10",
+    "slug": "overcast_soft_light",
+    "englishName": "Overcast Soft Light",
+    "koreanName": "흐린 날의 확산광",
+    "shortDescriptionKo": "흐린 날의 하늘처럼 넓고 균일하게 퍼지는 부드러운 빛.",
+    "shortDescriptionEn": "Gentle light like a cloudy sky.",
+    "detailedPromptKo": "흐린 하늘처럼 넓은 면에서 중성의 부드러운 빛을 비추고 바닥 접촉부에 옅은 그늘을 남기세요.",
+    "detailedPromptEn": "Use a large cool-neutral skylight from above with gentle wrap and minimal directionality. Keep contact shadows soft and subdued.",
+    "categories": [
+      "soft",
+      "natural"
+    ],
+    "recommendedIndustries": [
+      "떡케이크",
+      "꽃집",
+      "뜨개공방",
+      "인물 사진",
+      "네일"
+    ],
+    "imagePath": "assets/images/lighting/10_overcast_soft_light.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 흐린 날의 확산광을 적용한 예시"
+  },
+  {
+    "id": "golden-hour",
+    "number": "11",
+    "slug": "golden_hour",
+    "englishName": "Golden Hour",
+    "koreanName": "골든아워 조명",
+    "shortDescriptionKo": "해질 무렵 낮은 각도의 따뜻한 황금빛과 길게 이어지는 그림자.",
+    "shortDescriptionEn": "Low warm sunlight with long shadows.",
+    "detailedPromptKo": "낮은 각도의 금빛을 옆에서 비추고 길게 늘어진 그림자를 만드세요. 따뜻한 직광과 조금 더 차가운 주변광을 섞으세요.",
+    "detailedPromptEn": "Use low-angle warm daylight from the side. Give the amber glass a golden glow, with elongated shadows and a modest cooler ambient fill.",
+    "categories": [
+      "natural",
+      "warm"
+    ],
+    "recommendedIndustries": [
+      "디저트",
+      "꽃집",
+      "카페",
+      "인물 사진"
+    ],
+    "imagePath": "assets/images/lighting/11_golden_hour.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 골든아워 조명을 적용한 예시"
+  },
+  {
+    "id": "sodium-vapor",
+    "number": "12",
+    "slug": "sodium_vapor",
+    "englishName": "Sodium Vapor",
+    "koreanName": "나트륨등 조명",
+    "shortDescriptionKo": "나트륨 가로등처럼 깊은 주황색을 띠는 조명.",
+    "shortDescriptionEn": "Deep amber light like a sodium street lamp.",
+    "detailedPromptKo": "앰버 오렌지색 방향광을 비추고 중성 보조광을 줄이세요. 반사면과 배경에 광원의 색을 자연스럽게 표현하세요.",
+    "detailedPromptEn": "Use a deep amber-orange sodium-vapor source with very little neutral fill. Keep the spectral cast consistent on reflective surfaces and in the existing scene.",
+    "categories": [
+      "warm",
+      "creative"
+    ],
+    "recommendedIndustries": [
+      "카페",
+      "가죽공방",
+      "향수 및 캔들"
+    ],
+    "imagePath": "assets/images/lighting/12_sodium_vapor.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 나트륨등 조명을 적용한 예시"
+  },
+  {
+    "id": "fluorescent",
+    "number": "13",
+    "slug": "fluorescent",
+    "englishName": "Fluorescent",
+    "koreanName": "형광등 조명",
+    "shortDescriptionKo": "형광등 특유의 차갑고 인공적인 빛.",
+    "shortDescriptionEn": "Cool strips of artificial light.",
+    "detailedPromptKo": "위에서 차갑고 약간 녹색 기운이 도는 빛을 비추세요. 반사면에는 길게 늘어난 형광등 반사를 표현하세요.",
+    "detailedPromptEn": "Use a cool, slightly greenish overhead fluorescent strip with a long soft reflection and muted color rendering.",
+    "categories": [
+      "cool",
+      "creative"
+    ],
+    "recommendedIndustries": [
+      "네일",
+      "액세서리",
+      "패션"
+    ],
+    "imagePath": "assets/images/lighting/13_fluorescent.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 형광등 조명을 적용한 예시"
+  },
+  {
+    "id": "practicals-only",
+    "number": "14",
+    "slug": "practicals_only",
+    "englishName": "Practicals Only",
+    "koreanName": "생활 조명",
+    "shortDescriptionKo": "화면 밖 생활 조명에서 나오는 듯한 국소적인 빛과 빠른 감쇠.",
+    "shortDescriptionEn": "A local pool of light from an off-frame lamp.",
+    "detailedPromptKo": "화면 밖 생활 조명 한 개로 따뜻한 국소광과 빠르게 어두워지는 주변을 만드세요.",
+    "detailedPromptEn": "Use one warm off-frame practical lamp as the main source. Let it create a localized pool, rapid falloff and quiet shadow beyond.",
+    "categories": [
+      "warm",
+      "dramatic"
+    ],
+    "recommendedIndustries": [
+      "카페",
+      "뜨개공방",
+      "향수 및 캔들"
+    ],
+    "imagePath": "assets/images/lighting/14_practicals_only.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 생활 조명을 적용한 예시"
+  },
+  {
+    "id": "candlelight",
+    "number": "15",
+    "slug": "candlelight",
+    "englishName": "Candlelight",
+    "koreanName": "촛불 조명",
+    "shortDescriptionKo": "화면 밖 촛불처럼 낮고 은은한 따뜻한 빛. 제품은 점화하지 않는다.",
+    "shortDescriptionEn": "Quiet warm light with steep falloff.",
+    "detailedPromptKo": "화면 밖 낮은 촛불 한 개처럼 작고 따뜻한 빛을 비추세요. 작은 반사광과 빠른 감쇠를 표현하세요.",
+    "detailedPromptEn": "Simulate one small off-frame candle at low height. Use dim, intimate warm illumination, small reflections and steep falloff. Keep the product candle closed and unlit.",
+    "categories": [
+      "warm",
+      "dramatic"
+    ],
+    "recommendedIndustries": [
+      "디저트",
+      "카페",
+      "향수 및 캔들"
+    ],
+    "imagePath": "assets/images/lighting/15_candlelight.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 촛불 조명을 적용한 예시",
+    "constraints": {
+      "ko": "촛불이나 불꽃을 추가하지 마세요.",
+      "en": "Do not add candles or flames."
+    }
+  },
+  {
+    "id": "firelight",
+    "number": "16",
+    "slug": "firelight",
+    "englishName": "Firelight",
+    "koreanName": "불꽃 반사광",
+    "shortDescriptionKo": "화면 밖 불꽃의 반사광처럼 깊고 따뜻한 빛. 화면에 불꽃은 없다.",
+    "shortDescriptionEn": "Low, rich amber reflections from off-frame firelight.",
+    "detailedPromptKo": "화면 밖의 낮은 불빛처럼 깊은 주황빛과 붉은빛을 섞어 불규칙한 따뜻한 반사를 만드세요.",
+    "detailedPromptEn": "Simulate a broad low off-frame fire as the source. Use deeper orange heat, uneven warm reflections and dramatic falloff. Keep the product candle closed and unlit, with no visible flames or smoke.",
+    "categories": [
+      "warm",
+      "dramatic"
+    ],
+    "recommendedIndustries": [
+      "카페",
+      "가죽공방",
+      "향수 및 캔들"
+    ],
+    "imagePath": "assets/images/lighting/16_firelight.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 불꽃 반사광을 적용한 예시",
+    "constraints": {
+      "ko": "실제 불꽃을 추가하지 마세요.",
+      "en": "Do not add visible flames."
+    }
+  },
+  {
+    "id": "moonlight",
+    "number": "17",
+    "slug": "moonlight",
+    "englishName": "Moonlight",
+    "koreanName": "달빛 조명",
+    "shortDescriptionKo": "달빛처럼 은은하고 차가운 푸른빛.",
+    "shortDescriptionEn": "Dim cool blue light with soft shadows.",
+    "detailedPromptKo": "한쪽에서 약하고 차가운 푸른빛을 비추세요. 주변은 어둡게 하고 제품의 윤곽과 그림자는 부드럽게 남기세요.",
+    "detailedPromptEn": "Use a weak cool-blue directional night source with low diffuse fill. Preserve softly visible edges and cool reflections.",
+    "categories": [
+      "cool",
+      "natural"
+    ],
+    "recommendedIndustries": [
+      "꽃집",
+      "액세서리",
+      "향수 및 캔들",
+      "인물 사진"
+    ],
+    "imagePath": "assets/images/lighting/17_moonlight.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 달빛 조명을 적용한 예시"
+  },
+  {
+    "id": "flashlight",
+    "number": "18",
+    "slug": "flashlight",
+    "englishName": "Flashlight",
+    "koreanName": "손전등 조명",
+    "shortDescriptionKo": "작고 원형에 가까운 영역에 집중되는 손전등 빛.",
+    "shortDescriptionEn": "A small circular beam with dark surroundings.",
+    "detailedPromptKo": "원형 빛줄기를 제품 일부에 집중시키고 원의 중앙은 밝게, 바깥은 빠르게 어두워지게 하세요.",
+    "detailedPromptEn": "Use a narrow round handheld beam from off camera with a bright center, soft spill and fast falloff to surrounding shadow.",
+    "categories": [
+      "dramatic",
+      "creative"
+    ],
+    "recommendedIndustries": [
+      "네일",
+      "액세서리",
+      "향수 및 캔들"
+    ],
+    "imagePath": "assets/images/lighting/18_flashlight.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 손전등 조명을 적용한 예시"
+  },
+  {
+    "id": "underlighting",
+    "number": "19",
+    "slug": "underlighting",
+    "englishName": "Underlighting",
+    "koreanName": "하부 조명",
+    "shortDescriptionKo": "제품 아래에서 위로 비추어 그림자가 위쪽으로 뻗는 조명.",
+    "shortDescriptionEn": "Upward light and upward cast shadows.",
+    "detailedPromptKo": "아래에서 집중광을 위로 비추세요. 낮은 테두리와 반사면을 밝히고 그림자가 위로 뻗게 하세요.",
+    "detailedPromptEn": "Bounce a concentrated low source up toward the product fronts. Light lower edges and let shadows project upward onto the existing background.",
+    "categories": [
+      "dramatic",
+      "creative"
+    ],
+    "recommendedIndustries": [
+      "네일",
+      "액세서리",
+      "패션"
+    ],
+    "imagePath": "assets/images/lighting/19_underlighting.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 하부 조명을 적용한 예시"
+  },
+  {
+    "id": "red-emergency",
+    "number": "20",
+    "slug": "red_emergency",
+    "englishName": "Red Emergency",
+    "koreanName": "레드 비상등 조명",
+    "shortDescriptionKo": "강렬한 적색 비상등이 비추는 긴장감 있는 조명.",
+    "shortDescriptionEn": "Saturated red light and deep shadows.",
+    "detailedPromptKo": "화면 밖 비상등의 붉은 방향광을 비추고 강렬한 반사광과 깊은 그림자를 만드세요.",
+    "detailedPromptEn": "Use intense off-frame red emergency illumination. Keep distinct red glass reflections and shadow depth while retaining recognizable labels and material relief.",
+    "categories": [
+      "dramatic",
+      "warm",
+      "creative"
+    ],
+    "recommendedIndustries": [
+      "네일",
+      "패션",
+      "향수 및 캔들"
+    ],
+    "imagePath": "assets/images/lighting/20_red_emergency.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 레드 비상등 조명을 적용한 예시"
+  },
+  {
+    "id": "lightning-flash",
+    "number": "21",
+    "slug": "lightning_flash",
+    "englishName": "Lightning Flash",
+    "koreanName": "번개 조명",
+    "shortDescriptionKo": "번개처럼 순간적으로 강하고 차가운 직광.",
+    "shortDescriptionEn": "An abrupt cold flash with sharp shadows.",
+    "detailedPromptKo": "한쪽 위에서 차갑고 강한 흰빛을 비추세요. 강한 반사광과 선명한 그림자를 만드세요.",
+    "detailedPromptEn": "Simulate a sudden cold white-blue flash from high to one side. Render brief hard highlights and sharply directional shadows. Add no visible lightning bolt.",
+    "categories": [
+      "cool",
+      "dramatic",
+      "creative"
+    ],
+    "recommendedIndustries": [
+      "네일",
+      "액세서리",
+      "패션",
+      "인물 사진"
+    ],
+    "imagePath": "assets/images/lighting/21_lightning_flash.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 번개 조명을 적용한 예시",
+    "constraints": {
+      "ko": "번개 형상은 추가하지 마세요.",
+      "en": "Do not add a visible lightning bolt."
+    }
+  },
+  {
+    "id": "backlit-silhouette",
+    "number": "22",
+    "slug": "backlit_silhouette",
+    "englishName": "Backlit Silhouette",
+    "koreanName": "역광 실루엣",
+    "shortDescriptionKo": "강한 역광으로 제품 앞면을 어둡게 떨어뜨리는 실루엣 조명.",
+    "shortDescriptionEn": "A luminous background and dark product front.",
+    "detailedPromptKo": "제품 뒤에서 강한 빛을 비춰 배경을 밝히고 앞면 보조광을 줄이세요. 반투명 소재에는 투과광을 표현하세요.",
+    "detailedPromptEn": "Place a powerful backlight behind the products to light the existing backdrop and transmit through the glass. Keep front fill very low for readable silhouettes and faint label detail.",
+    "categories": [
+      "dramatic",
+      "creative"
+    ],
+    "recommendedIndustries": [
+      "꽃집",
+      "패션",
+      "향수 및 캔들",
+      "인물 사진"
+    ],
+    "imagePath": "assets/images/lighting/22_backlit_silhouette.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 역광 실루엣을 적용한 예시"
+  },
+  {
+    "id": "rim-light",
+    "number": "23",
+    "slug": "rim_light",
+    "englishName": "Rim Light",
+    "koreanName": "윤곽 조명",
+    "shortDescriptionKo": "후측면의 좁은 광원이 만드는 섬세한 윤곽 하이라이트.",
+    "shortDescriptionEn": "Fine highlights around the product outline.",
+    "detailedPromptKo": "제품 뒤쪽 옆에서 좁은 빛을 비추세요. 외곽에 얇고 선명한 빛을 만들고 앞면에 최소한의 보조광을 남기세요.",
+    "detailedPromptEn": "Use a gridded rear-side strip to trace thin clean highlights along the existing outlines, with low neutral fill for the labels.",
+    "categories": [
+      "dramatic"
+    ],
+    "recommendedIndustries": [
+      "네일",
+      "액세서리",
+      "패션",
+      "인물 사진"
+    ],
+    "imagePath": "assets/images/lighting/23_rim_light.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 윤곽 조명을 적용한 예시"
+  },
+  {
+    "id": "colored-gels",
+    "number": "24",
+    "slug": "colored_gels",
+    "englishName": "Colored Gels",
+    "koreanName": "컬러 젤 조명",
+    "shortDescriptionKo": "서로 다른 두 색의 젤 조명이 유리와 린넨에 각기 다른 색의 반사광을 만든다.",
+    "shortDescriptionEn": "Two colors of light from different sides.",
+    "detailedPromptKo": "양쪽에서 청록과 따뜻한 산호색 젤 조명을 비추세요. 두 빛이 유리와 주변 표면에 자연스럽게 반사되게 하세요.",
+    "detailedPromptEn": "Use distinct cyan and warm coral gelled sources from opposite sides. Let their reflections and spill fall naturally across glass and linen while preserving label detail and material identity.",
+    "categories": [
+      "creative",
+      "cool"
+    ],
+    "recommendedIndustries": [
+      "꽃집",
+      "네일",
+      "패션",
+      "인물 사진"
+    ],
+    "imagePath": "assets/images/lighting/24_colored_gels.webp",
+    "imageAlt": "WAY To YOU 캔들과 성냥병에 컬러 젤 조명을 적용한 예시"
+  }
+]

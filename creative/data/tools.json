@@ -1,0 +1,80 @@
+[
+  {
+    "id": "lighting",
+    "title": "The Art of Light",
+    "subtitle": "AI Lighting Prompt Generator",
+    "category": "Lighting",
+    "description": "제품 사진 한 장에 24가지 조명을 적용하는 프롬프트.",
+    "volume": "01",
+    "coverImage": "assets/images/lighting/01_rembrandt.webp",
+    "route": "lighting/",
+    "status": "available",
+    "accessType": "free",
+    "version": "1.0.0"
+  },
+  {
+    "id": "background",
+    "title": "The Art of Space",
+    "subtitle": "Background Prompt Generator",
+    "category": "Background",
+    "description": "제품에 어울리는 배경과 공간을 만드는 프롬프트.",
+    "volume": "02",
+    "coverImage": "assets/images/lighting/10_overcast_soft_light.webp",
+    "route": null,
+    "status": "coming-soon",
+    "accessType": "free",
+    "version": null
+  },
+  {
+    "id": "angle",
+    "title": "The Art of Angle",
+    "subtitle": "Camera Angle Prompt Generator",
+    "category": "Camera Angle",
+    "description": "제품의 매력을 살리는 촬영 구도와 카메라 앵글.",
+    "volume": "03",
+    "coverImage": "assets/images/lighting/06_hard_top_light.webp",
+    "route": null,
+    "status": "coming-soon",
+    "accessType": "free",
+    "version": null
+  },
+  {
+    "id": "color",
+    "title": "The Art of Color",
+    "subtitle": "Color Prompt Generator",
+    "category": "Color",
+    "description": "브랜드에 어울리는 색감과 사진 보정 가이드.",
+    "volume": "04",
+    "coverImage": "assets/images/lighting/24_colored_gels.webp",
+    "route": null,
+    "status": "coming-soon",
+    "accessType": "free",
+    "version": null
+  },
+  {
+    "id": "poster",
+    "title": "The Art of Design",
+    "subtitle": "Poster Prompt Generator",
+    "category": "Poster",
+    "description": "제품을 소개하는 광고 포스터 프롬프트.",
+    "volume": "05",
+    "coverImage": "assets/images/lighting/04_high_key.webp",
+    "route": null,
+    "status": "coming-soon",
+    "accessType": "free",
+    "version": null
+  },
+  {
+    "id": "motion",
+    "title": "The Art of Motion",
+    "subtitle": "Motion Prompt Generator",
+    "category": "Motion",
+    "description": "제품 사진을 영상으로 풀어내는 모션 프롬프트.",
+    "volume": "06",
+    "coverImage": "assets/images/lighting/11_golden_hour.webp",
+    "route": null,
+    "status": "coming-soon",
+    "accessType": "free",
+    "version": null
+  }
+]

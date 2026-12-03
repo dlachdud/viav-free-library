@@ -1,0 +1,17 @@
+@font-face { font-family: Pretendard; src: url('../assets/fonts/PretendardVariable.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+:root {
+  --paper: #f5f3ef;
+  --paper-muted: #ebe8e1;
+  --surface: #fff;
+  --ink: #302e2b;
+  --muted: #77756f;
+  --secondary-ink: #625f58;
+  --sage: #929c83;
+  --deep-sage: #626f57;
+  --line: #ddd9d2;
+  --button: #343630;
+  --focus: #475e3d;
+  --serif: 'Baskerville', 'Georgia', serif;
+  --sans: 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif;
+  --wrap: 76rem;
+}
