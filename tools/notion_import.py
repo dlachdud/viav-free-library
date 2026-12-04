@@ -152,6 +152,14 @@ def convert(raw, title):
     text = re.sub(r"<callout[^>]*>(.*?)</callout>", lambda m: "\n".join("> " + l for l in inline(m.group(1)).split("\n") if l.strip()), text, flags=re.S)
     # 노션 여러 줄 인용(<quote>…</quote>)도 > 인용으로 (2026-12-01 비아: 인용이 자료실에서 안 보임)
     text = re.sub(r"<quote[^>]*>(.*?)</quote>", lambda m: "\n".join("> " + l.strip() for l in inline(m.group(1)).split("\n") if l.strip()), text, flags=re.S)
+    # 노션 HTML 목록(<ul><li>…</li></ul>, <ol>)도 자료실 목록으로 (2026-12-04 비아: 조명 자료에서 <li> 가 글자로 보임)
+    def html_list(m):
+        items = [inline(x).replace("\n", " ") for x in re.findall(r"<li[^>]*>(.*?)</li>", m.group(2), flags=re.S)]
+        items = [x for x in items if x.strip()]
+        if m.group(1) == "ol":
+            return "\n" + "\n".join(f"{k}. {x}" for k, x in enumerate(items, 1)) + "\n"
+        return "\n" + "\n".join(f"- {x}" for x in items) + "\n"
+    text = re.sub(r"<(ul|ol)[^>]*>(.*?)</\1>", html_list, text, flags=re.S)
     # 2) 코드 · 표를 먼저 바꿔 두고, 나머지는 줄 단위
     blocks, out = [], []
     parts = re.split(r"(```[^\n]*\n.*?```|<table.*?</table>)", text, flags=re.S)
