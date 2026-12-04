@@ -4,6 +4,14 @@
   "fetched_at": "2026-12-04",
   "pages": [
     {
+      "id": "42baf78d7b3481508197e1fc7cc2134c",
+      "notion_title": "CC | 업종별 링크 이름·순서 예시",
+      "icon": "🔴",
+      "date": "2026-12-04",
+      "web_published": null,
+      "last_edited": "2026-12-03T22:15:07.097Z"
+    },
+    {
       "id": "429af78d7b34819e9f98e25b0e16589f",
       "notion_title": "CC | 사진 고칠 때 쓰는 부탁 문장 모음",
       "icon": "🔴",
@@ -338,6 +346,14 @@
       "date": "2026-11-28",
       "web_published": null,
       "last_edited": "2026-11-28T12:44:06.964Z"
+    },
+    {
+      "id": "42baf78d7b3481588275fc42af760f0c",
+      "notion_title": "CR | 사진 한 장으로 만드는 24스타일의 조명",
+      "icon": "custom:viav-monogram-milk",
+      "date": "2026-12-04",
+      "web_published": null,
+      "last_edited": "2026-12-03T12:41:05.695Z"
     }
   ]
 }
