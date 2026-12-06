@@ -78,11 +78,18 @@ def html_table(block):
 
 
 PROMPT_HINT = re.compile(r"(줘|알려|만들어|부탁|써 줘|정리해|추천해|제안해)")
+# 영어 이미지 프롬프트도 프롬프트로 (2026-12-06 비아: 홀리데이 광고컷 영어 프롬프트가 잠금 위로 나옴)
+PROMPT_HINT_EN = re.compile(r"\b(photo|photograph|product|image|composition|lighting)\b", re.I)
+
+
+def is_english_prompt(body):
+    en = len(re.findall(r"[A-Za-z]", body))
+    return en > len(re.findall(r"[가-힣]", body)) and en >= 120 and PROMPT_HINT_EN.search(body) is not None
 
 
 def code_block(lang_body):
     body = lang_body.strip("\n")
-    kind = "프롬프트" if PROMPT_HINT.search(body) else "문장"
+    kind = "프롬프트" if PROMPT_HINT.search(body) or is_english_prompt(body) else "문장"
     return f"```{kind}\n{body}\n```"
 
 
