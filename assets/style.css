@@ -222,4 +222,5 @@ a.card:hover { border-color: var(--taupe); }
   .doc td:first-child { font-weight: 700; color: var(--ink-strong); }
 }
 
-.doc .doc-img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 8px 0; }
+/* 세로로 긴 사진은 높이 560px까지만 (2026-12-07 비아: 노션에서 줄인 크기처럼) */
+.doc .doc-img { display: block; width: auto; max-width: 100%; height: auto; max-height: 560px; border-radius: 12px; margin: 8px auto; }
