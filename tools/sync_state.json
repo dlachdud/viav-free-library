@@ -1,5 +1,11 @@
 {
   "published": {
+    "433af78d7b34819e99d8d152a49a9064": {
+      "title": "뮤즈 프롬프트 5개 + 10억 토큰 초대 코드",
+      "hash": "3305bd87334842f8",
+      "slug": "muse-prompts-invite-code",
+      "category": "AI로-콘텐츠-만들기"
+    },
     "429af78d7b3481b8b11fc7471fc59c5a": {
       "title": "픽업 안내 문구 + 시간표 양식",
       "hash": "da2a2a0c6b4ece17",
@@ -73,5 +79,5 @@
       "category": "AI로-콘텐츠-만들기"
     }
   },
-  "updated": "2026-12-06 23:55"
+  "updated": "2026-12-12 00:03"
 }
