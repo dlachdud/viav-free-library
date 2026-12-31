@@ -154,6 +154,8 @@ def convert(raw, title):
     drop(r"^👉 \[@viav\\?_here 인스타그램 바로가기\]\([^)]*\)\s*$", "인스타 바로가기")
     drop(r"<p>[^<]*?(?:(?!</p>).)*릴스 첫 10개 기획 템플릿.*?</p>", "템플릿 소식 문구")
     text = re.sub(r"<p\s*/>", "\n", text)
+    # 노션 2단 구성(<columns><column>)은 틀만 빼고 안의 내용은 위에서 아래로 (2026-12-31 자막 템플릿 자료)
+    text = re.sub(r"^[ \t]*</?columns?(?:\s[^>]*)?>[ \t]*$", "\n", text, flags=re.M)
     text = re.sub(r"^-{3,}\s*$", "\n", text, flags=re.M)
     # 다른 콜아웃은 인용 상자로
     text = re.sub(r"<callout[^>]*>(.*?)</callout>", lambda m: "\n".join("> " + l for l in inline(m.group(1)).split("\n") if l.strip()), text, flags=re.S)
@@ -231,9 +233,13 @@ def text_len(b):
     return len(re.sub(r"[\s#|*`>\-\[\]【】_]", "", b))
 
 
+# 상자 밖에 적힌 캡컷 템플릿 링크도 잠금 아래 (2026-12-31 자막 템플릿 자료)
+CAPCUT_LINK = re.compile(r"\]\(https?://(?:www\.)?capcut\.com/")
+
+
 def is_secret(b):
     # 프롬프트 · 영상 · 링크가 든 상자(템플릿·파일 받는 곳)는 항상 잠금 아래 (링크 상자 2026-11-26 비아)
-    return b.startswith("```프롬프트") or b.startswith("@영상") or (b.startswith(">") and re.search(r"\]\(https?://", b) is not None)
+    return b.startswith("```프롬프트") or b.startswith("@영상") or (b.startswith(">") and re.search(r"\]\(https?://", b) is not None) or CAPCUT_LINK.search(b) is not None
 
 
 def units_of(block):
