@@ -96,6 +96,12 @@ function mount(app, opts) {
       }
       const vid = t.match(/^@영상\s+(\S+)/);
       if (vid) { out.push(videoHtml(vid[1])); i++; continue; }
+      if (/^@빨강\s/.test(t)) {
+        const red = [];
+        while (i < lines.length && /^@빨강\s/.test(lines[i].trim())) red.push(lines[i++].trim().replace(/^@빨강\s+/, ""));
+        out.push(`<p class="red">${red.map(inline).join("<br>")}</p>`);
+        continue;
+      }
       const img = t.match(/^!\[([^\]]*)\]\(([^)\s]+)\)$/);
       if (img) { const src = /^https?:\/\//.test(img[2]) ? img[2] : BASE + img[2]; out.push(`<p><img class="doc-img" src="${esc(src)}" alt="${esc(img[1])}" loading="lazy"></p>`); i++; continue; }
       const h = t.match(/^(#{1,3})\s+(.*)$/);
@@ -135,7 +141,7 @@ function mount(app, opts) {
         continue;
       }
       const buf = [];
-      while (i < lines.length && lines[i].trim() && !/^(```|#{1,3}\s|[-*]\s|\d+[.)]\s|>|\||@영상\s|!\[)/.test(lines[i].trim())) buf.push(lines[i++].trim());
+      while (i < lines.length && lines[i].trim() && !/^(```|#{1,3}\s|[-*]\s|\d+[.)]\s|>|\||@영상\s|@빨강\s|!\[)/.test(lines[i].trim())) buf.push(lines[i++].trim());
       if (!buf.length) { buf.push(lines[i++].trim()); }
       out.push(`<p>${buf.map(inline).join("<br>")}</p>`);
     }

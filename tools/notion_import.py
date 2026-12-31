@@ -154,6 +154,8 @@ def convert(raw, title):
     drop(r"^👉 \[@viav\\?_here 인스타그램 바로가기\]\([^)]*\)\s*$", "인스타 바로가기")
     drop(r"<p>[^<]*?(?:(?!</p>).)*릴스 첫 10개 기획 템플릿.*?</p>", "템플릿 소식 문구")
     text = re.sub(r"<p\s*/>", "\n", text)
+    # 문단 전체가 빨간 글씨인 안내(<p color="red">)는 줄마다 "@빨강 " 을 붙여 빨간 글씨로 (2026-12-31 비아)
+    text = re.sub(r'<p color="red">(.*?)</p>', lambda m: "\n" + "\n".join("@빨강 " + l.strip() for l in inline(m.group(1)).split("\n") if l.strip()) + "\n", text, flags=re.S)
     # 노션 2단 구성(<columns><column>)은 틀만 빼고 안의 내용은 위에서 아래로 (2026-12-31 자막 템플릿 자료)
     text = re.sub(r"^[ \t]*</?columns?(?:\s[^>]*)?>[ \t]*$", "\n", text, flags=re.M)
     text = re.sub(r"^-{3,}\s*$", "\n", text, flags=re.M)
@@ -230,6 +232,7 @@ def split_blocks(body):
 def text_len(b):
     if b.startswith("@영상") or b.startswith("!["):
         return 0  # 영상·그림은 공개 비율 글자 수에 넣지 않아요
+    b = re.sub(r"^@빨강 ", "", b, flags=re.M)  # 빨간 글씨 표시는 글자 수에 넣지 않아요
     return len(re.sub(r"[\s#|*`>\-\[\]【】_]", "", b))
 
 
